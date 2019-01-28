@@ -53,4 +53,5 @@ Checklist for Committers (before merging)
 * Did the right documentation get added or updated (or removed)?
 * Do these changes need to be highlighted on the Release Notes? (see [[Release Note Guidelines]])
 * Does the commit message have the Issue number prepended? (DDF-####)
+    * **For commits created to resolve GH Issues during the pilot and beyond, please prefix the issue number with a 0 until we roll over at issue #10000, ie: `DDF-0####`. This kludgy solution will avoid overlap with issues created in Jira.**
 * Does the commit message explain **what & why**? [[Git Commit Message Guidelines]]
