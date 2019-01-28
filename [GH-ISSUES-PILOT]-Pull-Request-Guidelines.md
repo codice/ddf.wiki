@@ -53,4 +53,4 @@ Checklist for Committers (before merging)
 * Did the right documentation get added or updated (or removed)?
 * Do these changes need to be highlighted on the Release Notes? (see [[Release Note Guidelines]])
 * Does the commit message have the Issue number prepended? (DDF-####)
-* Does the commit message explain **what & why**? [Git Commit Message Guidelines](%5BGH-ISSUES-PILOT%5D-Git-Commit-Message-Guidelines)
+* Does the commit message explain **what & why**? [[Git Commit Message Guidelines]]
