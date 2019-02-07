@@ -23,7 +23,7 @@ Let's say `MyItemView.hbs` looks like this:
 ```handlebars
 <div>Hello World</div>
 ```
-If we wanted to convert this simple Marionette view to react, we would first need to import React into the component file.  Your IDE won't complain about this, but at runtime nothing will work if you don't.  This is because JSX is just syntactic sugar for calls to React.
+If we wanted to convert this simple Marionette view to React, we would first need to import React into the component file.  Your IDE won't complain about this, but at runtime nothing will work if you don't.  This is because JSX is just syntactic sugar for calls to React.
 ```
 import * as React from 'react'
 Marionette.ItemView.extend({
@@ -259,7 +259,7 @@ Marionette.LayoutView.extend({
 })
 ```
 But given that the ItemViewDefinition isn't as complex, we can go further here:
-```
+```javascript
 import MarionetteRegionContainer from 'someUniquePath/marionette-region-container'
 
 const collection = new Backbone.Collection([
@@ -287,7 +287,7 @@ Marionette.LayoutView.extend({
 })
 ```
 Or, since the ItemViewDefinition isn't too complex, we could choose to inline the component.
-```
+```javascript
 import MarionetteRegionContainer from 'someUniquePath/marionette-region-container'
 
 const collection = new Backbone.Collection([
@@ -316,7 +316,7 @@ Sometimes we can't just `toJSON` a model and pass it to a React component becaus
 
 Let's dive into an example to get a better understanding
 ## React with Backbone Example 1
-```
+```javascript
 const model = new Backbone.model({
     currentTitle: 'Someone selected this'
 })
