@@ -317,6 +317,7 @@ Sometimes we can't just `toJSON` a model and pass it to a React component becaus
 Let's dive into an example to get a better understanding
 ## React with Backbone Example 1
 ```javascript
+import withListenTo from 'someUniquePath/backbone-container'
 const model = new Backbone.model({
     currentTitle: 'Someone selected this'
 })
@@ -339,8 +340,9 @@ class MyComponent extends React.Component {
       return <div> Title: {currentTitle}</div>
    }
 }
+export default withListenTo(MyComponent)
 ```
-No need to worry about lifecycles or having to manually unlisten.  The HOC takes care of cleaning up listeners for you just as Backbone or Marionette components would.
+No need to worry about lifecycles or having to manually unlisten.  The HOC takes care of cleaning up listeners for you just as Backbone or Marionette components would.  Just remember to wrap your component before exporting it!
 
 # Summary
 That's basically all the information you'll need to get started.  The components you encounter are likely to be more complex and possibly use other Backbone / Marionette functionality (such as serializeData), so don't be afraid to look at the documentation for the frameworks or ask someone for help.
