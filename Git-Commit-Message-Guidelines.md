@@ -2,13 +2,13 @@
 
 #### Commit Subject Line
 1. Begin the subject line with the name of the project, "DDF", followed by a dash, followed by the issue number
-  - If the issue was created in JIRA, use the four digits of the issue number. For example, "DDF-1212"
-  - If the issue was created in GitHub, prefix the four digits of the issue number with a zero. For example "DDF-01212"
-1. Separate subject from the body with a blank line
+    - If the issue was created in JIRA, use the four digits of the issue number. For example, "DDF-1212"
+    - If the issue was created in GitHub, prefix the four digits of the issue number with a zero. For example "DDF-01212"
+2. Separate subject from the body with a blank line
 1. Limit the subject line to 50 characters
 1. Capitalize the first word of the subject line
 1. Do not end the subject line with a period
-1. Use the imperative mood in the subject line
+1. Use the imperative in the subject line
 
 #### Commit Body Message
 1. Wrap the body at 72 characters
@@ -17,7 +17,7 @@
 #### Example of a Good Commit Message
 
 ```
-DDF-1234 Short (50 chars or less) summary of changes
+DDF-1234 Write a (50 chars or less) summary of changes
 
 More detailed explanatory text, *if* necessary.  Wrap it to
 about 72 characters or so.  In some contexts, the first
