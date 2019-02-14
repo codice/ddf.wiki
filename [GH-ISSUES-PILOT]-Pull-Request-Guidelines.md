@@ -2,10 +2,13 @@
 1. For changes that will need to be committed to both the release branch and master, make the initial PR against the release branch. Once that PR is merged, open the PR against master.
 1. Fill out the template on your pull request https://github.com/codice/ddf/blob/master/PULL_REQUEST_TEMPLATE.
 1. Create an appropriate title for the Pull Request.
-    1. Include the branch name in the PR title for a non-master branch. Indicating the branch on the title is helpful for reviewers.
+    1. Include the branch name in the PR title for a non-master branch. Indicating the issue number on the title is helpful for reviewers.
         ```
         [2.13.x] DDF-9999 Good Ticket Title
         ```
+
+        - If the issue originated in JIRA, use the four-digit JIRA issue number
+        - If the issue originated in GitHub, use prefix the GitHub issue number with a zero. For example, "DDF-09999"
         Another helpful piece of information to give reviewers is to link the original master ticket (if applicable) at the top of the forwardport PR description, e.g:
         ```
         ### Forwardport of https://github.com/codice/ddf/pulls/9999
