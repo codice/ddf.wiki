@@ -1,21 +1,20 @@
-## Don't Do This!
-[[/images/commit-xkcd.png|XKCD Git commit message comic]]
+# Commit Message Style Guide
 
-## Do This Instead!
-(from http://chris.beams.io/posts/git-commit/#seven-rules)
-
-1. Separate subject from body with a blank line
+#### Commit Subject Line
+1. Begin the subject line with the name of the project, "DDF", followed by a dash, followed by the issue number
+  - If the issue was created in JIRA, use the four digits of the issue number. For example, "DDF-1212"
+  - If the issue was created in GitHub, prefix the four digits of the issue number with a zero. For example "DDF-01212"
+1. Separate subject from the body with a blank line
 1. Limit the subject line to 50 characters
-1. Capitalize the subject line
+1. Capitalize the first word of the subject line
 1. Do not end the subject line with a period
 1. Use the imperative mood in the subject line
+
+#### Commit Body Message
 1. Wrap the body at 72 characters
-1. Use the body to explain *what* and *why* vs. *how*
-    1. In particular, try to give some idea of the expected behavior this commit adds.
+1. Use the body to explain *what* and *why* vs. *how*. In particular, try to give some idea of the expected behavior this commit adds.
 
-⚠️ As an addendum, subjects should also be prefixed with a corresponding ticket number, e.g., "DDF-1234".
-
-A good commit message looks like this: (from http://www.git-scm.com/book/en/v2/Distributed-Git-Contributing-to-a-Project#Commit-Guidelines)
+#### Example of a Good Commit Message
 
 ```
 DDF-1234 Short (50 chars or less) summary of changes
@@ -38,7 +37,10 @@ Further paragraphs come after blank lines.
 ```
 
 ## Why Does This Matter?
-* Points 1 and 2 are probably the most important ones. The convention of a short, meaningful title followed by a blank line is used throughout git, github, and many other tools. Following this convention helps produce more readable output from the various logging tools, makes things like annotate or blame more readable, and forces you to think critically and communicate clearly about the work you are doing in each commit.
-* Points 3, 4, and 5 will help you write good, consistent, readable titles. A title should answer the question of "When this commit is applied, it will...". A commit *does something*. It is an action performed on the codebase, and the title should reflect the imperative nature of commits.
-* Points 6 and 7 will help make the body of your commit message more readable, and ensure that it communicates the information other developers will need when they read it. The *how* is in the diff, your commit message needs to explain *what* and *why*.
- 
+* Short, meaningful titles, followed by a blank line is used throughout git, GitHub, and other tools. Following this convention produces more readable output from logging tools and it makes things like annotating or blaming more readable. It also forces the developer to think critically and communicate clearly about the work done in each commit.
+* Good titles save the teams from extra reading and research into the purpose of a commit. A title should answer the question of "When this commit is applied, it will...". A commit *does something*. It is an action performed on the codebase, and the title should reflect the imperative nature of commits.
+* Ensures the body of a commit communicates the information other developers need. The *how* is in the diff, the commit message needs to explain *what* and *why*. 
+
+#### References
+ - [Git SCM Manual](http://www.git-scm.com/book/en/v2/Distributed-Git-Contributing-to-a-Project#Commit-Guidelines)
+ - [The seven rules of a great Git commit message](http://chris.beams.io/posts/git-commit/#seven-rules)
