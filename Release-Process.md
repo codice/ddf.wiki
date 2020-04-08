@@ -34,10 +34,8 @@ Sample Versioning
 ***
 
 3.  Release from the DDF Pipeline job
-[Direct Link to Pipeline Job](https://jenkins.phx.connexta.com/service/jenkins/blue/organizations/jenkins/release%2FDDFReleasePipeline/activity)
 ***
-
-*  After selecting the **DDFReleasePipeline** click the **Build with Parameters** option in the left menu bar.
+* [Direct Link to DDFReleasePipeline Job with **Build with Parameters**](https://jenkins.phx.connexta.com/service/jenkins/job/release/job/DDFReleasePipeline/build?delay=0sec)
 *  Enter the parameters for your release and click build.
 ***
 
