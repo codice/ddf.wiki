@@ -17,12 +17,12 @@ Sample Versioning
 1. Create new DDF Branch
    "We release off the branch so that there are no concerns about another PR being merged to master. This is also ensures that the new branch is more controlled and saves the step of having to announcing pausing merging into master."
 2. Minor and Major Releases (for patch releases such as 2.22.1, skip to the next section)
-  1.  Create the new branch
+*  Create the new branch
     `git co -b 2.22.x`
-  2.  Set a new development version on the branch
+*  Set a new development version on the branch
     `mvn versions:set`
     `Enter the new version to set 2.22.0:`
-  3. Push the new branch
+*  Push the new branch
      `git push origin 2.22.x`
 3.  Release from the DDF Pipeline job
   1.  After selecting the **DDFReleasePipeline** click the **Build with Parameters** option in the left menu bar.
