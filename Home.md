@@ -1,5 +1,8 @@
 Welcome to the ddf wiki!
 
+# How to release
+[Release Process](https://github.com/codice/ddf/wiki/Release-Process)
+
 # Developer Guides
 [Migrating Marionette Components to React](https://github.com/codice/ddf/wiki/Migrating-Marionette-Components-to-React)
 
