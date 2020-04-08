@@ -34,8 +34,12 @@ Sample Versioning
 ***
 
 3.  Release from the DDF Pipeline job
+***
+
 *  After selecting the **DDFReleasePipeline** click the **Build with Parameters** option in the left menu bar.
 *  Enter the parameters for your release and click build.
+***
+
 * Branch - This is the branch that should be released. For DDF this should always be a <major>.<minor>.x branch. Ex. 2.21.x
 * nextDevVersion - Under normal release circumstances this field should not need to be populated as the build will just increment the version bug number by 1. Ex 2.11.0-SNAPSHOT will become 2.11.1-SNAPSHOT
 * releaseType - There are three different types of release, Build, RC, and Release. See the Release Types section for the differences.  
@@ -43,12 +47,20 @@ Sample Versioning
 * skipTests - This option if checked will skip all the unit tests, itests, and static analysis when performing the release. Depending on how finicky the CI environment is at the time it might be necessary to check this option.
 * testRun - If this option is selected all the normal release processing will occur but nothing will be push to the repo and no artifacts will be deployed. Select this option if you just want to verify the release process is working.
 * Insert image here!
+***
+
 3.  Monitor the DDF Release job
+***
+
 * The job progress can be monitored (view the log) on Jenkins at: http://jenkins.phx.connexta.com/service/jenkins/job/release/job/DDFReleasePipeline/
 *  Click on the stage to view
 *  Then click on the `Logs` button.
+***
+
 4.  After the release job completes (at least the Push Commits/Tags stage when the release tag is created), the new branch can be created and pushed. This represents the new branch that will be used to patch this release.
 5. Set a new version on DDF Master
+***
+
 * Check out the tag
        `cd /DDF-Fork`
        `git co master`
@@ -59,10 +71,14 @@ Sample Versioning
 * Push the new branch
        `git push origin ddf-update-version`
 * Create a Pull request for this change and comment build now just to verify the build is successful. For example: https://github.com/codice/ddf/pull/5606
+***
 
 6  Update the DDF Documentation
+***
+
 * Confluence Release Notes (can be done while the pipeline runs) - Create or update the existing release notes page for the released version under https://codice.atlassian.net/wiki/spaces/DDF/pages/71275152/Release+Notes. In the past, creating a new Release Notes pages has been accomplished by copying the previous Release Notes page and updating the version numbers.
 
 * http://github.io/ Page (Normally handled by Rick, after the release)
+***
 
-        
+    
