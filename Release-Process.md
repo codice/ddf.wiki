@@ -46,7 +46,7 @@ Sample Versioning
 * skipTests - This option if checked will skip all the unit tests, itests, and static analysis when performing the release. Depending on how finicky the CI environment is at the time it might be necessary to check this option.
 * testRun - If this option is selected all the normal release processing will occur but nothing will be push to the repo and no artifacts will be deployed. Select this option if you just want to verify the release process is working.
 * artifactRedeploy - It is only used in the case that you have to "redeploy" because the "deploy" phase fails while deploying artifacts.  This is a reminder to ensure you properly enable this capability in Nexus.
-* ![Example](https://imgur.com/a/hZlbJYw)
+* ![Example](https://i.imgur.com/cfRdDg6.png)
 ***
 
 3.  Monitor the DDF Release job
