@@ -87,7 +87,7 @@ http://codice.org/ddf/Documentation-versions.html serves the DDF documentation 
 ***
 7. Github Release (needs to be done by a committer, after the release)
 ***
-Go to https://github.com/codice/ddf/releases  and draft a new release.
+Go to the [Github Release Area](https://github.com/codice/ddf/releases) and draft a new release.
 
 * Use the tag you just pushed up for ddf
 
